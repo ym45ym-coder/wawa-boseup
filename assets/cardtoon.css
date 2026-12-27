@@ -1,0 +1,120 @@
+.cardtoon {
+    width: min(100%, 694px);
+    margin: 0 auto;
+    text-align: center;
+}
+
+.cardtoon h3 {
+    margin: 0;
+    color: #182018;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.cardtoon-hint {
+    margin: 8px 0 0;
+    color: #66705f;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+.cardtoon-gallery {
+    position: relative;
+    margin: 28px auto 52px;
+}
+
+.cardtoon-track {
+    position: relative;
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    padding: 0 12%;
+    scroll-snap-type: x mandatory;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+}
+
+.cardtoon-track::-webkit-scrollbar {
+    display: none;
+}
+
+.cardtoon-slide {
+    flex: 0 0 76%;
+    min-width: 0;
+    scroll-snap-align: center;
+    scroll-snap-stop: always;
+}
+
+.cardtoon-slide img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.cardtoon-arrow {
+    position: absolute;
+    z-index: 1;
+    top: 50%;
+    display: grid;
+    width: 42px;
+    height: 42px;
+    place-items: center;
+    padding: 0 0 3px;
+    transform: translateY(-50%);
+    border: 1px solid #e5e8e1;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.94);
+    box-shadow: 0 3px 12px rgba(24, 32, 24, 0.16);
+    color: #182018;
+    font-size: 30px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.cardtoon-arrow:disabled {
+    opacity: 0.55;
+    cursor: default;
+}
+
+.cardtoon-arrow:focus-visible,
+.cardtoon-track:focus-visible {
+    outline: 2px solid #f47414;
+    outline-offset: 3px;
+}
+
+.cardtoon-arrow-prev {
+    left: 6px;
+}
+
+.cardtoon-arrow-next {
+    right: 6px;
+}
+
+@media (max-width: 600px) {
+    .cardtoon-track {
+        gap: 10px;
+        padding-inline: 9%;
+    }
+
+    .cardtoon-slide {
+        flex-basis: 82%;
+    }
+
+    .cardtoon-arrow {
+        width: 36px;
+        height: 36px;
+        font-size: 27px;
+    }
+
+    .cardtoon-arrow-prev {
+        left: 2px;
+    }
+
+    .cardtoon-arrow-next {
+        right: 2px;
+    }
+}
