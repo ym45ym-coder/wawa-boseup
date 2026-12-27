@@ -1,5 +1,5 @@
 .cardtoon {
-    width: min(100%, 694px);
+    width: min(100%, 860px);
     margin: 0 auto;
     text-align: center;
 }
@@ -30,7 +30,7 @@
     display: flex;
     gap: 12px;
     overflow-x: auto;
-    padding: 0 12%;
+    padding: 0 9%;
     scroll-snap-type: x mandatory;
     overscroll-behavior-x: contain;
     scrollbar-width: none;
@@ -42,7 +42,7 @@
 }
 
 .cardtoon-slide {
-    flex: 0 0 76%;
+    flex: 0 0 100%;
     min-width: 0;
     scroll-snap-align: center;
     scroll-snap-stop: always;
@@ -95,13 +95,18 @@
 }
 
 @media (max-width: 600px) {
+    .cardtoon-gallery {
+        width: calc(100% + 28px);
+        margin-left: -14px;
+    }
+
     .cardtoon-track {
         gap: 10px;
-        padding-inline: 9%;
+        padding-inline: 7%;
     }
 
     .cardtoon-slide {
-        flex-basis: 82%;
+        flex-basis: 100%;
     }
 
     .cardtoon-arrow {
